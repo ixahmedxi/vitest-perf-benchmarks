@@ -1,0 +1,1 @@
+run `pnpm bench:jsdom` vs `pnpm bench:browser`
